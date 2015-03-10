@@ -27,3 +27,17 @@ Nice to have in the future:
 * organizers should be able to setup their own forms, manage questions in the form. They can change all the buttons / headers / labels to use their own language.
 * organizers can only see applications for their own event
 * 4 types of questions: paragraph, long text, checkboxes, radio buttons
+
+## Scope:
+
+1. Form management in Django Admin - :white_check_mark: 
+2. Displaying form to candidate - :white_check_mark: 
+3. Saving data entered to the form 
+4. Displaying list of applications for organizers with sorting
+5. Displaying detail of application and scoring for organizers
+6. Assigning people to groups: accepted / waitlisted / rejected (assigning one person + bulk assigning) 
+7. Sending emails to chosen groups 
+8. Generating confirmation links, tracking clicks on the links
+9. Displaying RSVP status on attendees list
+10. Additional question about opt-in to newsletter in each form
+11. Ability to assign accepted people to groups of 3 
