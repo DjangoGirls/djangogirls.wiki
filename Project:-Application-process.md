@@ -1,5 +1,3 @@
-# Project: Application process
-
 Organizers of Django Girls events currently do not have tools to manage the application process for each event, yet they receive 200+ applications from candidates for events. 
 
 How the process currently looks like?
