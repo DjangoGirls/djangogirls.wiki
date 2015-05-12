@@ -32,12 +32,12 @@ Nice to have in the future:
 
 1. Form management in Django Admin - :white_check_mark: 
 2. Displaying form to candidate - :white_check_mark: 
-3. Saving data entered to the form 
-4. Displaying list of applications for organizers with sorting
-5. Displaying detail of application and scoring for organizers
-6. Assigning people to groups: accepted / waitlisted / rejected (assigning one person + bulk assigning) 
+3. Saving data entered to the form  - :white_check_mark: 
+4. Displaying list of applications for organizers with sorting - :white_check_mark: 
+5. Displaying detail of application and scoring for organizers - :white_check_mark: 
+6. Assigning people to groups: accepted / waitlisted / rejected (assigning one person + bulk assigning)  - :white_check_mark: 
 7. Sending emails to chosen groups 
 8. Generating confirmation links, tracking clicks on the links
 9. Displaying RSVP status on attendees list
-10. Additional question about opt-in to newsletter in each form
-11. Ability to assign accepted people to groups of 3 
+10. Additional question about opt-in to newsletter in each form - :white_check_mark: 
+11. Ability to assign accepted people to groups of 3 (*this is not in MVP scope*)
